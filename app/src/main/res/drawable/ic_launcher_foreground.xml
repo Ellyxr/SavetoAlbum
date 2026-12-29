@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Album folder with a download arrow. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,38h16l6,6h22a4,4 0 0 1 4,4v24a4,4 0 0 1 -4,4h-44a4,4 0 0 1 -4,-4v-30a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#0099CC"
+        android:pathData="M51,50h6v10h6l-9,10l-9,-10h6z" />
+</vector>

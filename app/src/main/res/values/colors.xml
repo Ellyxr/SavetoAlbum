@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="light">true</bool>
+    <color name="page">#F6F6F8</color>
+    <color name="accent">#1C1C1E</color>
+    <color name="card">#FBFBFC</color>
+    <color name="card_header">#F4F4F6</color>
+    <color name="card_line">#E4E4E9</color>
+    <color name="field">#EDEDF1</color>
+    <color name="text_main">#1C1C1E</color>
+    <color name="text_soft">#5E5E65</color>
+    <color name="text_error">#C62828</color>
+    <color name="button_top">#34343A</color>
+    <color name="button_bottom">#17171A</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="pressed">#22808088</color>
+    <color name="delete">#D32F2F</color>
+    <color name="delete_text">#FFFFFF</color>
+    <color name="switch_off">#B9B9BF</color>
+    <color name="switch_thumb_off">#FFFFFF</color>
+    <color name="tile_blue">#DCEAF7</color>
+    <color name="tile_sand">#F6EFDC</color>
+    <color name="tile_green">#E6F6DC</color>
+    <color name="step_icon">#FFFFFF</color>
+    <color name="step_blue">#2F6FED</color>
+    <color name="step_purple">#7A4FE0</color>
+    <color name="step_green">#1E8E4E</color>
+    <color name="step_orange">#C96A00</color>
+</resources>

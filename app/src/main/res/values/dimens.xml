@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_radius">18dp</dimen>
+    <dimen name="item_radius">12dp</dimen>
+    <dimen name="cover_size">64dp</dimen>
+    <dimen name="album_cell_height">100dp</dimen>
+    <dimen name="photo_size">120dp</dimen>
+</resources>

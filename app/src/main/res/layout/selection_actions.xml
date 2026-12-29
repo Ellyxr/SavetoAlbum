@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/selection_actions"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:padding="16dp"
+    android:visibility="gone">
+
+    <!-- Only the home screen shows these two, for albums. -->
+    <Button
+        android:id="@+id/pin"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/button_soft"
+        android:minWidth="0dp"
+        android:paddingHorizontal="4dp"
+        android:stateListAnimator="@null"
+        android:text="@string/pin"
+        android:textAllCaps="false"
+        android:textColor="@color/text_main"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/rename"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/button_soft"
+        android:minWidth="0dp"
+        android:paddingHorizontal="4dp"
+        android:stateListAnimator="@null"
+        android:text="@string/rename"
+        android:textAllCaps="false"
+        android:textColor="@color/text_main"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+    <!-- Only the album screen shows these two, for photos. -->
+    <Button
+        android:id="@+id/send"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/button_soft"
+        android:minWidth="0dp"
+        android:paddingHorizontal="4dp"
+        android:stateListAnimator="@null"
+        android:text="@string/send"
+        android:textAllCaps="false"
+        android:textColor="@color/text_main"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/zip"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/button_soft"
+        android:minWidth="0dp"
+        android:paddingHorizontal="4dp"
+        android:stateListAnimator="@null"
+        android:text="@string/zip"
+        android:textAllCaps="false"
+        android:textColor="@color/text_main"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/delete"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/button_soft"
+        android:minWidth="0dp"
+        android:paddingHorizontal="4dp"
+        android:stateListAnimator="@null"
+        android:text="@string/delete"
+        android:textAllCaps="false"
+        android:textColor="@color/text_error"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/move"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_weight="1"
+        android:background="@drawable/button"
+        android:minWidth="0dp"
+        android:paddingHorizontal="4dp"
+        android:stateListAnimator="@null"
+        android:text="@string/move"
+        android:textAllCaps="false"
+        android:textColor="@color/button_text"
+        android:textSize="15sp" />
+</LinearLayout>
